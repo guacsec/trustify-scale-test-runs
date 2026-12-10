@@ -1,0 +1,10 @@
+{
+  "kind": "branch-daily",
+  "branch": "release/0.7.z",
+  "branch_slug": "0.7.z",
+  "commit": "96951ca7b748c45ec49472ce2caf749e48f3a5ea",
+  "commit_url": "https://github.com/guacsec/trustify/commit/96951ca7b748c45ec49472ce2caf749e48f3a5ea",
+  "dataset": "scale-20260317T023702Z",
+  "scenario": "etc/scenarios/main/full-20260317T023702Z.json5",
+  "run_url": "https://github.com/guacsec/trustify-scale-test-runs/actions/runs/48469683415"
+}
