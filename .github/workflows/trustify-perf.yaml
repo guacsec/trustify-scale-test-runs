@@ -37,10 +37,9 @@ on:
         default: full
         required: true
       dump:
-        description: "Full dataset dump (e.g. scale-20261030T081751Z; used when dataset is full)"
+        description: "Full dataset dump (e.g. scale-20261030T081751Z); leave blank to use the default for the selected mode"
         type: string
-        default: scale-20260317T023702Z
-        required: true
+        required: false
       duration:
         description: Locust duration (use 1m for a quick runner check)
         type: string
@@ -94,7 +93,7 @@ jobs:
         id: inputs
         env:
           DATASET: ${{ env.DATASET }}
-          DUMP_LABEL: ${{ inputs.dump || 'scale-20260317T023702Z' }}
+          DUMP_LABEL: ${{ inputs.dump || (inputs.mode == 'branch' && 'scale-20260317T023702Z') || 'scale-20261210T132625Z' }}
           DURATION: ${{ env.DURATION }}
         run: |
           if [[ ! "$DURATION" =~ ^[1-9][0-9]*[smhd]$ ]]; then

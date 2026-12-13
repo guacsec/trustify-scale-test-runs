@@ -60,8 +60,9 @@ be published for inspection. PR runs retain Locust's error exit status.
 
 ### Datasets
 
-- **`full` (default):** restores the database and storage snapshot
-  `20260317T023702Z` from the Trustify dump bucket. Set the workflow's `dump`
+- **`full` (default):** restores a database and storage snapshot from the Trustify
+  dump bucket. Daily main-branch and PR runs default to `scale-20261210T132625Z`;
+  branch runs default to `scale-20260317T023702Z`. Set the workflow's `dump`
   input to another `scale-<timestamp>Z` value to select a different full dump;
   Locust uses its matching
   `tools/perf/etc/scenarios/main/full-<timestamp>Z.json5` scenario file from the
